@@ -1,0 +1,2696 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Domine o Poder de Lotar Sua Agenda e Se Tornar a Nail Designer Mais Disputada da Sua Região. Jornada Lota Agenda - Curso para Nail Designer."
+    />
+    <title>
+      Jornada Lota Agenda - Curso para Nail Designer | Alanna Barbosa
+    </title>
+
+    
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1396079991894793');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1396079991894793&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Reset */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      /* CSS Variables */
+      :root {
+        --background: #0d0d0d;
+        --foreground: #f5f5f5;
+        --card: #1a1a1a;
+        --card-foreground: #f5f5f5;
+        --primary: #d4707a;
+        --primary-foreground: #ffffff;
+        --secondary: #1f1f1f;
+        --muted: #262626;
+        --muted-foreground: #a3a3a3;
+        --accent: #d4707a;
+        --border: #333333;
+        --font-serif: "Playfair Display", Georgia, serif;
+        --font-sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        font-family: var(--font-sans);
+        background-color: var(--background);
+        color: var(--foreground);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 16px;
+      }
+
+      @media (min-width: 768px) {
+        .container {
+          padding: 0 24px;
+        }
+      }
+
+      /* Typography */
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: var(--font-serif);
+        font-weight: 700;
+        line-height: 1.2;
+      }
+
+      .text-gradient {
+        background: linear-gradient(135deg, var(--primary) 0%, #e8a0a8 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+
+      .decorative-dots {
+        color: var(--primary);
+        font-size: 1rem;
+        letter-spacing: 0.5em;
+        text-align: center;
+        margin-bottom: 1rem;
+      }
+
+      /* Buttons */
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 16px 32px;
+        background: linear-gradient(135deg, green, rgb(36, 207, 36) 100%);
+        color: var(--primary-foreground);
+        font-size: 1rem;
+        font-weight: 600;
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        text-decoration: none;
+        box-shadow: 0 4px 15px rgba(7, 179, 1, 0.4);
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(212, 112, 122, 0.5);
+      }
+
+      /* Gradients */
+      .gradient-hero {
+        background: linear-gradient(
+          180deg,
+          var(--background) 0%,
+          #151515 50%,
+          var(--background) 100%
+        );
+      }
+
+      .gradient-accent {
+        background: linear-gradient(135deg, var(--primary) 0%, #c45a64 100%);
+      }
+
+      /* Cards */
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 24px;
+      }
+
+      /* Animations */
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-20px);
+        }
+      }
+
+      .animate-float {
+        animation: float 6s ease-in-out infinite;
+      }
+
+      /* ==================== HERO SECTION ==================== */
+      .hero-section {
+        position: relative;
+        overflow: hidden;
+      }
+
+      .announcement-bar {
+        width: 100%;
+        background: var(--primary);
+        padding: 8px 16px;
+        text-align: center;
+      }
+
+      .announcement-bar span {
+        color: var(--primary-foreground);
+        font-size: 0.75rem;
+        font-weight: 500;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+      }
+
+      @media (min-width: 768px) {
+        .announcement-bar {
+          padding: 12px 16px;
+        }
+        .announcement-bar span {
+          font-size: 0.875rem;
+        }
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 10;
+        padding: 24px 16px 48px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
+      @media (min-width: 768px) {
+        .hero-content {
+          padding: 48px 24px 96px;
+        }
+      }
+
+      .hero-image {
+        width: 100%;
+        max-width: 500px;
+        margin-bottom: 24px;
+      }
+
+      @media (min-width: 768px) {
+        .hero-image {
+          max-width: 700px;
+          margin-bottom: 32px;
+        }
+      }
+
+      .hero-image img {
+        width: 100%;
+        height: auto;
+        filter: drop-shadow(0 25px 50px rgba(0, 0, 0, 0.5));
+      }
+
+      .hero-text {
+        text-align: center;
+        max-width: 900px;
+      }
+
+      .hero-title {
+        font-size: 1.5rem;
+        margin-bottom: 16px;
+      }
+
+      @media (min-width: 768px) {
+        .hero-title {
+          font-size: 2rem;
+          margin-bottom: 24px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .hero-title {
+          font-size: 3rem;
+        }
+      }
+
+      .hero-subtitle {
+        font-size: 1rem;
+        color: var(--muted-foreground);
+        max-width: 700px;
+        margin: 0 auto 24px;
+      }
+
+      @media (min-width: 768px) {
+        .hero-subtitle {
+          font-size: 1.125rem;
+          margin-bottom: 40px;
+        }
+      }
+
+      .trust-badges {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 12px;
+        margin-top: 32px;
+        font-size: 0.75rem;
+        color: var(--muted-foreground);
+      }
+
+      @media (min-width: 768px) {
+        .trust-badges {
+          gap: 24px;
+          margin-top: 48px;
+          font-size: 0.875rem;
+        }
+      }
+
+      .trust-badges .dot {
+        width: 4px;
+        height: 4px;
+        background: var(--border);
+        border-radius: 50%;
+      }
+
+      /* ==================== PAIN POINTS SECTION ==================== */
+      .pain-section {
+        padding: 48px 0;
+        background: var(--secondary);
+      }
+
+      @media (min-width: 768px) {
+        .pain-section {
+          padding: 80px 0;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .pain-section {
+          padding: 128px 0;
+        }
+      }
+
+      .pain-content {
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      .section-title {
+        font-size: 1.5rem;
+        text-align: center;
+        margin-bottom: 16px;
+      }
+
+      @media (min-width: 768px) {
+        .section-title {
+          font-size: 2rem;
+          margin-bottom: 24px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .section-title {
+          font-size: 2.5rem;
+        }
+      }
+
+      .section-subtitle {
+        font-size: 1rem;
+        color: var(--muted-foreground);
+        text-align: center;
+        margin-bottom: 32px;
+      }
+
+      @media (min-width: 768px) {
+        .section-subtitle {
+          font-size: 1.125rem;
+          margin-bottom: 48px;
+        }
+      }
+
+      .pain-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        max-width: 700px;
+        margin: 0 auto 32px;
+      }
+
+      @media (min-width: 768px) {
+        .pain-list {
+          gap: 16px;
+          margin-bottom: 48px;
+        }
+      }
+
+      .pain-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 12px 16px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        transition: border-color 0.3s;
+      }
+
+      @media (min-width: 768px) {
+        .pain-item {
+          gap: 16px;
+          padding: 16px;
+        }
+      }
+
+      .pain-item:hover {
+        border-color: rgba(212, 112, 122, 0.5);
+      }
+
+      .pain-checkbox {
+        width: 20px;
+        height: 20px;
+        border: 2px solid var(--muted-foreground);
+        border-radius: 6px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      @media (min-width: 768px) {
+        .pain-checkbox {
+          width: 24px;
+          height: 24px;
+        }
+      }
+
+      .pain-item:hover .pain-checkbox {
+        border-color: var(--primary);
+        background: rgba(212, 112, 122, 0.2);
+      }
+
+      .pain-item span {
+        font-size: 0.875rem;
+      }
+
+      @media (min-width: 768px) {
+        .pain-item span {
+          font-size: 1rem;
+        }
+      }
+
+      .pain-cta {
+        padding: 24px;
+        background: rgba(212, 112, 122, 0.1);
+        border: 1px solid rgba(212, 112, 122, 0.3);
+        border-radius: 16px;
+        text-align: center;
+      }
+
+      @media (min-width: 768px) {
+        .pain-cta {
+          padding: 32px;
+        }
+      }
+
+      .pain-cta p {
+        font-size: 1rem;
+        color: var(--muted-foreground);
+        margin-bottom: 16px;
+      }
+
+      .pain-cta .highlight {
+        font-family: var(--font-serif);
+        font-size: 1.125rem;
+        font-weight: 600;
+      }
+
+      @media (min-width: 768px) {
+        .pain-cta .highlight {
+          font-size: 1.5rem;
+        }
+      }
+
+      /* ==================== POSITIONING SECTION ==================== */
+      .positioning-section {
+        padding: 48px 0;
+        background: var(--background);
+      }
+
+      @media (min-width: 768px) {
+        .positioning-section {
+          padding: 80px 0;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .positioning-section {
+          padding: 128px 0;
+        }
+      }
+
+      .positioning-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        margin-bottom: 40px;
+      }
+
+      @media (min-width: 1024px) {
+        .positioning-grid {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 16px;
+          margin-bottom: 64px;
+        }
+      }
+
+      .positioning-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 16px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        transition: border-color 0.3s;
+      }
+
+      @media (min-width: 640px) {
+        .positioning-item {
+          flex-direction: row;
+          gap: 12px;
+        }
+      }
+
+      @media (min-width: 768px) {
+        .positioning-item {
+          padding: 16px;
+        }
+      }
+
+      .positioning-item:hover {
+        border-color: rgba(212, 112, 122, 0.5);
+      }
+
+      .positioning-icon {
+        width: 32px;
+        height: 32px;
+        background: var(--primary);
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      @media (min-width: 768px) {
+        .positioning-icon {
+          width: 40px;
+          height: 40px;
+          border-radius: 8px;
+        }
+      }
+
+      .positioning-icon svg {
+        width: 16px;
+        height: 16px;
+        color: var(--primary-foreground);
+      }
+
+      @media (min-width: 768px) {
+        .positioning-icon svg {
+          width: 20px;
+          height: 20px;
+        }
+      }
+
+      .positioning-item span {
+        font-size: 0.75rem;
+        font-weight: 500;
+        text-align: center;
+      }
+
+      @media (min-width: 640px) {
+        .positioning-item span {
+          text-align: left;
+        }
+      }
+
+      @media (min-width: 768px) {
+        .positioning-item span {
+          font-size: 1rem;
+        }
+      }
+
+      .results-card {
+        padding: 24px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        text-align: center;
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      @media (min-width: 768px) {
+        .results-card {
+          padding: 32px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .results-card {
+          padding: 48px;
+        }
+      }
+
+      .results-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-bottom: 24px;
+      }
+
+      @media (min-width: 640px) {
+        .results-grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 16px;
+          margin-bottom: 32px;
+        }
+      }
+
+      .result-item {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 16px;
+        background: rgba(212, 112, 122, 0.1);
+        border: 1px solid rgba(212, 112, 122, 0.2);
+        border-radius: 12px;
+        text-align: left;
+      }
+
+      @media (min-width: 768px) {
+        .result-item {
+          gap: 12px;
+          padding: 16px;
+        }
+      }
+
+      .result-item span:first-child {
+        font-size: 1.125rem;
+      }
+
+      @media (min-width: 768px) {
+        .result-item span:first-child {
+          font-size: 1.5rem;
+        }
+      }
+
+      .result-item span:last-child {
+        font-size: 0.875rem;
+        font-weight: 500;
+      }
+
+      @media (min-width: 768px) {
+        .result-item span:last-child {
+          font-size: 1rem;
+        }
+      }
+
+      /* ==================== METHOD SECTION ==================== */
+      .method-section {
+        padding: 48px 0;
+        position: relative;
+        overflow: hidden;
+      }
+
+      @media (min-width: 768px) {
+        .method-section {
+          padding: 80px 0;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .method-section {
+          padding: 128px 0;
+        }
+      }
+
+      .method-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-bottom: 32px;
+      }
+
+      @media (min-width: 640px) {
+        .method-grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 24px;
+          margin-bottom: 48px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .method-grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .method-card {
+        padding: 16px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        transition: all 0.3s;
+      }
+
+      @media (min-width: 768px) {
+        .method-card {
+          padding: 24px;
+          border-radius: 16px;
+        }
+      }
+
+      .method-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+      }
+
+      .method-icon {
+        width: 40px;
+        height: 40px;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 12px;
+      }
+
+      @media (min-width: 768px) {
+        .method-icon {
+          width: 56px;
+          height: 56px;
+          border-radius: 12px;
+          margin-bottom: 16px;
+        }
+      }
+
+      .method-icon svg {
+        width: 20px;
+        height: 20px;
+        color: var(--primary-foreground);
+      }
+
+      @media (min-width: 768px) {
+        .method-icon svg {
+          width: 28px;
+          height: 28px;
+        }
+      }
+
+      .method-card h3 {
+        font-size: 1rem;
+        margin-bottom: 8px;
+      }
+
+      @media (min-width: 768px) {
+        .method-card h3 {
+          font-size: 1.25rem;
+          margin-bottom: 12px;
+        }
+      }
+
+      .method-card p {
+        font-size: 0.875rem;
+        color: var(--muted-foreground);
+        line-height: 1.6;
+      }
+
+      @media (min-width: 768px) {
+        .method-card p {
+          font-size: 1rem;
+        }
+      }
+
+      .accelerators-card {
+        max-width: 700px;
+        margin: 20px auto 0 auto;
+        padding: 16px;
+        background: linear-gradient(
+          135deg,
+          var(--card) 0%,
+          rgba(26, 26, 26, 0.8) 100%
+        );
+        border: 1px solid rgba(51, 51, 51, 0.5);
+        border-radius: 12px;
+      }
+
+      @media (min-width: 768px) {
+        .accelerators-card {
+          padding: 24px;
+          border-radius: 16px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .accelerators-card {
+          padding: 32px;
+        }
+      }
+
+      .accelerators-header {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+
+      @media (min-width: 768px) {
+        .accelerators-header {
+          gap: 12px;
+          margin-bottom: 16px;
+        }
+      }
+
+      .accelerators-header svg {
+        width: 20px;
+        height: 20px;
+        color: var(--accent);
+      }
+
+      @media (min-width: 768px) {
+        .accelerators-header svg {
+          width: 24px;
+          height: 24px;
+        }
+      }
+
+      .accelerators-header h3 {
+        font-size: 1rem;
+      }
+
+      @media (min-width: 768px) {
+        .accelerators-header h3 {
+          font-size: 1.25rem;
+        }
+      }
+
+      .accelerators-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 12px;
+      }
+
+      @media (min-width: 768px) {
+        .accelerators-list {
+          gap: 12px;
+          margin-top: 16px;
+        }
+      }
+
+      .accelerator-tag {
+        padding: 6px 12px;
+        background: var(--secondary);
+        border: 1px solid rgba(212, 112, 122, 0.2);
+        border-radius: 9999px;
+        font-size: 0.875rem;
+        font-weight: 500;
+      }
+
+      @media (min-width: 768px) {
+        .accelerator-tag {
+          padding: 8px 16px;
+          font-size: 1rem;
+        }
+      }
+
+      /* ==================== ABOUT SECTION ==================== */
+      .about-section {
+        padding: 48px 0;
+        background: var(--background);
+      }
+
+      @media (min-width: 768px) {
+        .about-section {
+          padding: 80px 0;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .about-section {
+          padding: 128px 0;
+        }
+      }
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      @media (min-width: 768px) {
+        .about-grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 32px;
+          align-items: center;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .about-grid {
+          gap: 48px;
+        }
+      }
+
+      .about-image-wrapper {
+        position: relative;
+        max-width: 300px;
+        margin: 0 auto;
+      }
+
+      @media (min-width: 768px) {
+        .about-image-wrapper {
+          max-width: 100%;
+        }
+      }
+
+      .about-image {
+        aspect-ratio: 3/4;
+        border-radius: 16px;
+        overflow: hidden;
+        border: 2px solid rgba(212, 112, 122, 0.3);
+      }
+
+      @media (min-width: 768px) {
+        .about-image {
+          border-radius: 24px;
+          border-width: 4px;
+        }
+      }
+
+      .about-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top;
+      }
+
+      .about-content h2 {
+        font-size: 1.5rem;
+        margin-bottom: 16px;
+      }
+
+      @media (min-width: 768px) {
+        .about-content h2 {
+          font-size: 2rem;
+          margin-bottom: 24px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .about-content h2 {
+          font-size: 2.5rem;
+        }
+      }
+
+      .about-quote {
+        font-family: var(--font-serif);
+        font-size: 1rem;
+        font-style: italic;
+        font-weight: 600;
+        color: var(--primary);
+        margin-bottom: 16px;
+      }
+
+      @media (min-width: 768px) {
+        .about-quote {
+          font-size: 1.25rem;
+          margin-bottom: 24px;
+        }
+      }
+
+      .about-list {
+        list-style: none;
+        margin-bottom: 16px;
+      }
+
+      @media (min-width: 768px) {
+        .about-list {
+          margin-bottom: 24px;
+        }
+      }
+
+      .about-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+        color: var(--muted-foreground);
+        margin-bottom: 8px;
+        font-size: 0.875rem;
+      }
+
+      @media (min-width: 768px) {
+        .about-list li {
+          font-size: 1rem;
+        }
+      }
+
+      .about-list li span {
+        color: var(--primary);
+      }
+
+      .about-text {
+        font-size: 0.875rem;
+        color: var(--muted-foreground);
+        margin-bottom: 16px;
+        line-height: 1.7;
+      }
+
+      @media (min-width: 768px) {
+        .about-text {
+          font-size: 1rem;
+          margin-bottom: 24px;
+        }
+      }
+
+      .about-cta-card {
+        padding: 16px;
+        background: var(--card);
+        border: 1px solid rgba(212, 112, 122, 0.3);
+        border-radius: 12px;
+      }
+
+      @media (min-width: 768px) {
+        .about-cta-card {
+          padding: 24px;
+          border-radius: 16px;
+        }
+      }
+
+      .about-cta-card p {
+        font-size: 0.875rem;
+        margin-bottom: 12px;
+      }
+
+      @media (min-width: 768px) {
+        .about-cta-card p {
+          font-size: 1rem;
+          margin-bottom: 16px;
+        }
+      }
+
+      .about-cta-card .cta-text {
+        font-family: var(--font-serif);
+        font-size: 1rem;
+        font-weight: 700;
+        color: var(--primary);
+      }
+
+      @media (min-width: 768px) {
+        .about-cta-card .cta-text {
+          font-size: 1.125rem;
+        }
+      }
+
+      /* ==================== TESTIMONIALS SECTION ==================== */
+      .testimonials-section {
+        padding: 80px 0;
+      }
+
+      @media (min-width: 768px) {
+        .testimonials-section {
+          padding: 128px 0;
+        }
+      }
+
+      .testimonials-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+
+      @media (min-width: 768px) {
+        .testimonials-grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+      }
+
+      .testimonial-card {
+        border-radius: 16px;
+        overflow: hidden;
+        border: 1px solid rgba(51, 51, 51, 0.5);
+        transition: all 0.3s;
+      }
+
+      .testimonial-card:hover {
+        transform: scale(1.02);
+        box-shadow: 0 0 40px rgba(212, 112, 122, 0.2);
+      }
+
+      .testimonial-card img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      /* ==================== GUARANTEE SECTION ==================== */
+      .guarantee-section {
+        padding: 48px 0;
+      }
+
+      @media (min-width: 768px) {
+        .guarantee-section {
+          padding: 80px 0;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .guarantee-section {
+          padding: 128px 0;
+        }
+      }
+
+      .guarantee-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+        padding: 24px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        max-width: 800px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      @media (min-width: 768px) {
+        .guarantee-card {
+          flex-direction: row;
+          gap: 32px;
+          padding: 32px;
+          border-radius: 24px;
+          text-align: left;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .guarantee-card {
+          padding: 48px;
+        }
+      }
+
+      .guarantee-icon {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        box-shadow: 0 0 40px rgba(212, 112, 122, 0.4);
+      }
+
+      @media (min-width: 768px) {
+        .guarantee-icon {
+          width: 96px;
+          height: 96px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .guarantee-icon {
+          width: 128px;
+          height: 128px;
+        }
+      }
+
+      .guarantee-icon svg {
+        width: 40px;
+        height: 40px;
+        color: var(--primary-foreground);
+      }
+
+      @media (min-width: 768px) {
+        .guarantee-icon svg {
+          width: 48px;
+          height: 48px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .guarantee-icon svg {
+          width: 64px;
+          height: 64px;
+        }
+      }
+
+      .guarantee-badge {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        font-size: 0.75rem;
+        font-weight: 500;
+        color: var(--accent);
+        margin-bottom: 12px;
+      }
+
+      @media (min-width: 768px) {
+        .guarantee-badge {
+          justify-content: flex-start;
+          font-size: 0.875rem;
+          margin-bottom: 16px;
+        }
+      }
+
+      .guarantee-badge svg {
+        width: 16px;
+        height: 16px;
+      }
+
+      @media (min-width: 768px) {
+        .guarantee-badge svg {
+          width: 20px;
+          height: 20px;
+        }
+      }
+
+      .guarantee-content h2 {
+        font-size: 1.5rem;
+        margin-bottom: 12px;
+      }
+
+      @media (min-width: 768px) {
+        .guarantee-content h2 {
+          font-size: 2rem;
+          margin-bottom: 16px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .guarantee-content h2 {
+          font-size: 2.25rem;
+        }
+      }
+
+      .guarantee-content p {
+        font-size: 1rem;
+        color: var(--muted-foreground);
+        line-height: 1.7;
+        margin-bottom: 12px;
+      }
+
+      @media (min-width: 768px) {
+        .guarantee-content p {
+          font-size: 1.125rem;
+          margin-bottom: 16px;
+        }
+      }
+
+      .guarantee-tagline {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 12px;
+        background: var(--secondary);
+        border: 1px solid rgba(212, 112, 122, 0.2);
+        border-radius: 9999px;
+        font-size: 0.875rem;
+      }
+
+      @media (min-width: 768px) {
+        .guarantee-tagline {
+          padding: 8px 16px;
+          font-size: 1rem;
+        }
+      }
+
+      .guarantee-tagline span:first-child {
+        font-weight: 500;
+      }
+
+      .guarantee-tagline span:last-child {
+        color: var(--accent);
+        font-weight: 600;
+      }
+
+      /* ==================== RECAP SECTION ==================== */
+      .recap-section {
+        padding: 48px 0;
+        background: var(--secondary);
+      }
+
+      @media (min-width: 768px) {
+        .recap-section {
+          padding: 80px 0;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .recap-section {
+          padding: 128px 0;
+        }
+      }
+
+      .recap-content {
+        max-width: 900px;
+        margin: 0 auto;
+      }
+
+      .benefits-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin: 32px 0;
+      }
+
+      @media (min-width: 640px) {
+        .benefits-grid {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 16px;
+          margin: 48px 0;
+        }
+      }
+
+      .benefit-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 16px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+      }
+
+      @media (min-width: 768px) {
+        .benefit-item {
+          padding: 16px;
+        }
+      }
+
+      .benefit-check {
+        width: 20px;
+        height: 20px;
+        background: var(--primary);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+      }
+
+      @media (min-width: 768px) {
+        .benefit-check {
+          width: 24px;
+          height: 24px;
+        }
+      }
+
+      .benefit-check svg {
+        width: 12px;
+        height: 12px;
+        color: var(--primary-foreground);
+      }
+
+      @media (min-width: 768px) {
+        .benefit-check svg {
+          width: 16px;
+          height: 16px;
+        }
+      }
+
+      .benefit-item span {
+        font-size: 0.875rem;
+      }
+
+      @media (min-width: 768px) {
+        .benefit-item span {
+          font-size: 1rem;
+        }
+      }
+
+      .pricing-card {
+        padding: 24px;
+        background: var(--card);
+        border: 1px solid rgba(212, 112, 122, 0.3);
+        border-radius: 16px;
+        text-align: center;
+      }
+
+      @media (min-width: 768px) {
+        .pricing-card {
+          padding: 32px;
+          border-radius: 24px;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .pricing-card {
+          padding: 48px;
+        }
+      }
+
+      .pricing-divider {
+        width: 48px;
+        height: 2px;
+        background: var(--primary);
+        margin: 0 auto 24px;
+      }
+
+      @media (min-width: 768px) {
+        .pricing-divider {
+          width: 64px;
+          margin-bottom: 32px;
+        }
+      }
+
+      .pricing-value {
+        font-family: var(--font-serif);
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: var(--primary);
+        margin-bottom: 8px;
+      }
+
+      @media (min-width: 768px) {
+        .pricing-value {
+          font-size: 3.5rem;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .pricing-value {
+          font-size: 4rem;
+        }
+      }
+
+      .pricing-value span {
+        font-size: 1.25rem;
+      }
+
+      @media (min-width: 768px) {
+        .pricing-value span {
+          font-size: 1.5rem;
+        }
+      }
+
+      .pricing-label {
+        font-size: 1rem;
+        color: var(--muted-foreground);
+      }
+
+      @media (min-width: 768px) {
+        .pricing-label {
+          font-size: 1.125rem;
+        }
+      }
+
+      .pricing-installment {
+        font-size: 0.75rem;
+        color: var(--muted-foreground);
+        margin-top: 8px;
+      }
+
+      @media (min-width: 768px) {
+        .pricing-installment {
+          font-size: 0.875rem;
+        }
+      }
+
+      .pricing-cta {
+        margin: 24px 0;
+      }
+
+      @media (min-width: 768px) {
+        .pricing-cta {
+          margin: 32px 0;
+        }
+      }
+
+      .pricing-badges {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+        font-size: 0.75rem;
+        color: var(--muted-foreground);
+      }
+
+      @media (min-width: 768px) {
+        .pricing-badges {
+          gap: 24px;
+        }
+      }
+
+      .pricing-badge {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .pricing-badge svg {
+        width: 16px;
+        height: 16px;
+      }
+
+      /* ==================== FINAL CTA SECTION ==================== */
+      .final-cta-section {
+        padding: 48px 0;
+        position: relative;
+        overflow: hidden;
+      }
+
+      @media (min-width: 768px) {
+        .final-cta-section {
+          padding: 80px 0;
+        }
+      }
+
+      @media (min-width: 1024px) {
+        .final-cta-section {
+          padding: 128px 0;
+        }
+      }
+
+      .final-cta-content {
+        max-width: 800px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .final-cta-badges {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 16px;
+        margin-top: 24px;
+        font-size: 0.75rem;
+        color: var(--muted-foreground);
+      }
+
+      @media (min-width: 768px) {
+        .final-cta-badges {
+          gap: 24px;
+          margin-top: 32px;
+          font-size: 0.875rem;
+        }
+      }
+
+      .final-cta-badge {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .final-cta-badge svg {
+        width: 16px;
+        height: 16px;
+        color: var(--accent);
+      }
+
+      .final-cta-badges .dot {
+        width: 4px;
+        height: 4px;
+        background: var(--border);
+        border-radius: 50%;
+        display: none;
+      }
+
+      @media (min-width: 640px) {
+        .final-cta-badges .dot {
+          display: block;
+        }
+      }
+
+      /* ==================== FOOTER SECTION ==================== */
+      .footer-section {
+        padding: 24px 0;
+        background: var(--card);
+        border-top: 1px solid var(--border);
+      }
+
+      @media (min-width: 768px) {
+        .footer-section {
+          padding: 32px 0;
+        }
+      }
+
+      .footer-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+      }
+
+      @media (min-width: 768px) {
+        .footer-content {
+          flex-direction: row;
+          justify-content: space-between;
+        }
+      }
+
+      .footer-brand {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.75rem;
+        color: var(--muted-foreground);
+      }
+
+      @media (min-width: 768px) {
+        .footer-brand {
+          font-size: 0.875rem;
+        }
+      }
+
+      .footer-brand svg {
+        width: 12px;
+        height: 12px;
+        color: var(--accent);
+        fill: var(--accent);
+      }
+
+      @media (min-width: 768px) {
+        .footer-brand svg {
+          width: 16px;
+          height: 16px;
+        }
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+        font-size: 0.75rem;
+      }
+
+      @media (min-width: 768px) {
+        .footer-links {
+          gap: 24px;
+          font-size: 0.875rem;
+        }
+      }
+
+      .footer-links a {
+        color: var(--muted-foreground);
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+
+      .footer-links a:hover {
+        color: var(--foreground);
+      }
+
+      /* SVG Icons (inline) */
+      .icon {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        vertical-align: middle;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section gradient-hero">
+      <div class="announcement-bar">
+        <span>Conteúdo Exclusivo para Nail Designer</span>
+      </div>
+
+      <div class="hero-content container">
+        <div class="hero-image">
+          <!-- SUBSTITUA PELA URL DA SUA IMAGEM -->
+          <img
+            src="img/header.png"
+            alt="Jornada Agenda Lotada - Curso para Nail Designer"
+          />
+        </div>
+
+        <div class="hero-text">
+          <h1 class="hero-title">
+            Domine o Poder de
+            <span class="text-gradient">Lotar Sua Agenda</span> e Se Tornar a
+            Nail Designer Mais Disputada da Sua Região
+          </h1>
+
+          <p class="hero-subtitle">
+            Em apenas <strong style="color: var(--foreground)">7 dias</strong>,
+            aplicando o método certo de
+            <strong style="color: var(--foreground)"
+              >posicionamento, conteúdo estratégico e captação ativa</strong
+            >, você verá oportunidades surgindo de todos os lados.
+          </p>
+
+          <a href="https://pay.kiwify.com.br/FYfEmqq" class="btn-primary" target="_blank">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            Quero Lotar Minha Agenda
+          </a>
+
+          <div class="trust-badges">
+            <div style="display: flex; align-items: center; gap: 8px">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="var(--primary)"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                <polyline points="17 6 23 6 23 12"></polyline>
+              </svg>
+              <span>+500 alunas</span>
+            </div>
+            <span class="dot"></span>
+            <span>Garantia de 7 dias</span>
+            <span class="dot"></span>
+            <span>Acesso imediato</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PAIN POINTS SECTION ==================== -->
+    <section class="pain-section">
+      <div class="container">
+        <div class="pain-content">
+          <div class="decorative-dots">✦✦✦</div>
+
+          <h2 class="section-title">
+            Quantas Vezes Você Sabia que Podia Crescer, Mas
+            <span class="text-gradient">Não Sabia Como?</span>
+          </h2>
+
+          <p class="section-subtitle">
+            Responda sinceramente… marque quantas forem
+            <strong style="color: var(--foreground)">SIM</strong>:
+          </p>
+
+          <div class="pain-list">
+            <div class="pain-item">
+              <div class="pain-checkbox"></div>
+              <span
+                >Travou na hora de gravar stories ou mostrar seu trabalho?</span
+              >
+            </div>
+            <div class="pain-item">
+              <div class="pain-checkbox"></div>
+              <span
+                >Sentiu que sua identidade visual não transmite
+                profissionalismo?</span
+              >
+            </div>
+            <div class="pain-item">
+              <div class="pain-checkbox"></div>
+              <span>Não sabe como transformar seguidores em clientes?</span>
+            </div>
+            <div class="pain-item">
+              <div class="pain-checkbox"></div>
+              <span
+                >Já percebeu que outras nail designers são lembradas… e você
+                não?</span
+              >
+            </div>
+            <div class="pain-item">
+              <div class="pain-checkbox"></div>
+              <span>Tem medo de se expor ou de parecer "forçada"?</span>
+            </div>
+            <div class="pain-item">
+              <div class="pain-checkbox"></div>
+              <span
+                >Não entende como usar conteúdo, parcerias ou indicações ao seu
+                favor?</span
+              >
+            </div>
+          </div>
+
+          <div class="pain-cta">
+            <p>Se você respondeu SIM para qualquer uma:</p>
+            <p class="highlight">
+              Você precisa aprender a se
+              <span style="color: var(--primary)">posicionar</span>, criar
+              <span style="color: var(--primary)">conteúdo que vende</span> e
+              ativar sua presença de forma
+              <span style="color: var(--primary)">estratégica</span>.
+            </p>
+            <p style="font-size: 0.875rem; margin-top: 16px">
+              (Exatamente o que você aprende dentro da Jornada.)
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== POSITIONING SECTION ==================== -->
+    <section class="positioning-section">
+      <div class="container">
+        <div style="max-width: 900px; margin: 0 auto; text-align: center">
+          <div class="decorative-dots">✦✦✦</div>
+
+          <h2 class="section-title">
+            Muita Gente Menos Preparada Chega Mais Longe Porque Dominou
+            <span class="text-gradient">Um Jogo que Ninguém Te Ensinou</span>
+          </h2>
+
+          <p
+            style="
+              font-size: 1rem;
+              color: var(--muted-foreground);
+              margin-bottom: 12px;
+            "
+          >
+            E não, não é sobre ter mais seguidores.
+          </p>
+          <p
+            style="
+              font-family: var(--font-serif);
+              font-size: 1.25rem;
+              font-weight: 600;
+              margin-bottom: 32px;
+            "
+          >
+            É sobre
+            <span class="text-gradient">ser vista como uma referência</span>.
+          </p>
+
+          <div class="positioning-grid">
+            <div class="positioning-item">
+              <div class="positioning-icon gradient-accent">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"
+                  />
+                  <path d="M5 3v4" />
+                  <path d="M19 17v4" />
+                  <path d="M3 5h4" />
+                  <path d="M17 19h4" />
+                </svg>
+              </div>
+              <span>Posicionamento pessoal</span>
+            </div>
+            <div class="positioning-item">
+              <div class="positioning-icon gradient-accent">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
+              </div>
+              <span>Identidade visual estratégica</span>
+            </div>
+            <div class="positioning-item">
+              <div class="positioning-icon gradient-accent">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"
+                  />
+                </svg>
+              </div>
+              <span>Conteúdo que cria conexão</span>
+            </div>
+            <div class="positioning-item">
+              <div class="positioning-icon gradient-accent">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                </svg>
+              </div>
+              <span>Comunicação que gera desejo</span>
+            </div>
+            <div class="positioning-item">
+              <div class="positioning-icon gradient-accent">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <span>Micro influência local</span>
+            </div>
+            <div class="positioning-item">
+              <div class="positioning-icon gradient-accent">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+              </div>
+              <span>Sistema de vendas no social</span>
+            </div>
+          </div>
+
+          <div class="results-card">
+            <p style="color: var(--muted-foreground); margin-bottom: 24px">
+              …cria um efeito que você já viu acontecer:
+            </p>
+
+            <div class="results-grid">
+              <div class="result-item">
+                <span>✨</span>
+                <span>Clientes aparecem "do nada".</span>
+              </div>
+              <div class="result-item">
+                <span>✨</span>
+                <span>As pessoas começam a confiar.</span>
+              </div>
+              <div class="result-item">
+                <span>✨</span>
+                <span>O Instagram passa a converter.</span>
+              </div>
+              <div class="result-item">
+                <span>✨</span>
+                <span>O nome começa a circular entre as clientes.</span>
+              </div>
+            </div>
+
+            <p style="color: var(--muted-foreground)">Isso não é sorte.</p>
+            <p
+              style="
+                font-family: var(--font-serif);
+                font-size: 1.5rem;
+                font-weight: 700;
+                color: var(--primary);
+                margin: 8px 0;
+              "
+            >
+              É método.
+            </p>
+            <p style="font-weight: 500; margin-top: 16px">
+              E agora é sua vez de aprender.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== METHOD SECTION ==================== -->
+    <section class="method-section gradient-hero">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: 40px">
+          <div class="decorative-dots" style="color: var(--accent)">✦✦✦</div>
+
+          <h2 class="section-title">
+            A Jornada <span class="text-gradient">Lota Agenda</span>
+          </h2>
+          <p
+            style="
+              font-size: 1rem;
+              color: var(--muted-foreground);
+              max-width: 700px;
+              margin: 0 auto;
+            "
+          >
+            O método que em 7 dias transforma sua imagem, sua atração de
+            clientes e sua agenda
+          </p>
+        </div>
+
+        <div class="method-grid" style="max-width: 1200px; margin: 0 auto">
+          <div class="method-card">
+            <div class="method-icon gradient-accent">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m2 4 3 12h14l3-12-6 7-4-7-4 7-6-7zm3 16h14" />
+              </svg>
+            </div>
+            <h3>
+              O Posicionamento que Torna Qualquer Nail Designer "Desejada"
+            </h3>
+            <p>
+              Como ajustar sua postura, sua imagem e sua comunicação para que as
+              pessoas sintam segurança antes mesmo de te conhecer.
+            </p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-icon gradient-accent">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </div>
+            <h3>O Instagram que Gera Marcação — Não Só Curtida</h3>
+            <p>
+              Descubra o que postar, como postar, quando postar, como criar
+              desejo e transformar seguidores em clientes divulgadores. Sem
+              mostrar o rosto se não quiser.
+            </p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-icon gradient-accent">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <h3>A Estratégia da Micro Influência Local</h3>
+            <p>Como se tornar referência na sua cidade mesmo sem seguidores.</p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-icon gradient-accent">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                <path d="M3 6h18" />
+                <path d="M16 10a4 4 0 0 1-8 0" />
+              </svg>
+            </div>
+            <h3>O Sistema de Vendas que Funciona Todos os Dias</h3>
+            <p>
+              Indicação, gatilhos, conversas, abordagem… tudo de forma natural.
+            </p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-icon gradient-accent">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <line x1="19" y1="8" x2="19" y2="14" />
+                <line x1="22" y1="11" x2="16" y2="11" />
+              </svg>
+            </div>
+            <h3>Como Criar Fluxo Constante de Novas Clientes</h3>
+            <p>
+              Parcerias, prospecção com cartões, redes locais, vizinhança,
+              salões…
+            </p>
+          </div>
+
+          <div class="method-card">
+            <div class="method-icon gradient-accent">
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                <polyline points="17 6 23 6 23 12"></polyline>
+              </svg>
+            </div>
+            <h3>O Plano de Crescimento Real</h3>
+            <p>
+              Para cobrar mais, atrair melhor e crescer de forma sustentável.
+            </p>
+          </div>
+        </div>
+
+        <div class="accelerators-card">
+          <div class="accelerators-header">
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"
+              />
+              <path
+                d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"
+              />
+              <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" />
+              <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" />
+            </svg>
+            <h3>Aceleradores Inclusos</h3>
+          </div>
+          <p style="font-size: 0.875rem; color: var(--muted-foreground)">
+            Tudo para acelerar seus resultados e evitar meses fracos:
+          </p>
+          <div class="accelerators-list">
+            <span class="accelerator-tag">Calendário de conteúdo</span>
+            <span class="accelerator-tag">Impulsionamento</span>
+            <span class="accelerator-tag">Gestão de agenda</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="about-section">
+      <div class="container">
+        <div class="decorative-dots">✦✦✦</div>
+
+        <div class="about-grid">
+          <div class="about-image-wrapper">
+            <div class="about-image">
+              <!-- SUBSTITUA PELA URL DA SUA IMAGEM -->
+              <img src="img/bio.JPG" alt="Alanna Barbosa" />
+            </div>
+          </div>
+
+          <div class="about-content">
+            <p style="color: var(--muted-foreground); margin-bottom: 8px">
+              Prazer,
+            </p>
+            <h2>sou Alanna Barbosa</h2>
+
+            <p class="about-quote">
+              Foram as estratégias de posicionamento e conexão que mudaram meu
+              negócio para sempre.
+            </p>
+
+            <p style="font-weight: 500; margin-bottom: 12px">
+              Eu sei exatamente como é:
+            </p>
+            <ul class="about-list">
+              <li><span>•</span> Ter talento, mas não ter agenda cheia.</li>
+              <li><span>•</span> Postar e não ver resultado.</li>
+              <li><span>•</span> Trabalhar duro e não ser reconhecida.</li>
+              <li>
+                <span>•</span> Ver pessoas menos preparadas passando na sua
+                frente.
+              </li>
+            </ul>
+
+            <p class="about-text">
+              Até que eu descobri que
+              <em
+                style="
+                  color: var(--foreground);
+                  font-style: normal;
+                  font-weight: 500;
+                "
+                >não era sobre técnica… era sobre estratégia e mentalidade.</em
+              >
+            </p>
+            <p class="about-text">
+              Quando entendi como me posicionar, produzir conteúdo certo e
+              atrair clientes do jeito correto, portas se abriram, minha agenda
+              lotou e meu faturamento mudou.
+            </p>
+
+            <div class="about-cta-card">
+              <p>
+                Hoje, não sou procurada apenas pelo que faço, mas pelo
+                <em
+                  style="
+                    color: var(--primary);
+                    font-style: normal;
+                    font-weight: 600;
+                  "
+                  >valor que entrego e pela forma como me posiciono</em
+                >.
+              </p>
+              <p class="cta-text">
+                E agora, quero te mostrar o caminho para você também destravar
+                sua profissão e conquistar o espaço que é seu por direito.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS SECTION ==================== -->
+    <section class="testimonials-section gradient-hero">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: 64px">
+          <div class="decorative-dots" style="color: var(--accent)">✦✦✦</div>
+
+          <h2 class="section-title">
+            Veja o Resultado de Quem Aplicou a
+            <span class="text-gradient">Metodologia Lota Agenda</span>
+          </h2>
+          <p style="font-size: 1.125rem; color: var(--muted-foreground)">
+            Histórias reais de transformação
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- SUBSTITUA PELAS URLs DAS SUAS IMAGENS DE DEPOIMENTOS -->
+          <div class="testimonial-card">
+            <img src="img/dedpoimentos/1.jpg" alt="Depoimento de aluna 1" />
+          </div>
+          <div class="testimonial-card">
+            <img src="img/dedpoimentos/2.jpg" alt="Depoimento de aluna 2" />
+          </div>
+          <div class="testimonial-card">
+            <img src="img/dedpoimentos/3.jpg" alt="Depoimento de aluna 3" />
+          </div>
+          <div class="testimonial-card">
+            <img src="img/dedpoimentos/4.jpg" alt="Depoimento de aluna 4" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GUARANTEE SECTION ==================== -->
+    <section class="guarantee-section gradient-hero">
+      <div class="container">
+        <div class="guarantee-card">
+          <div class="guarantee-icon gradient-accent">
+            <svg
+              width="64"
+              height="64"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+          </div>
+
+          <div class="guarantee-content">
+            <div class="guarantee-badge">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              <span>18 DIAS</span>
+            </div>
+
+            <h2>Garantia Incondicional de 18 Dias</h2>
+
+            <p>Aplique o método, siga os passos e veja os resultados.</p>
+            <p>
+              Se não funcionar para você,
+              <strong style="color: var(--foreground)"
+                >peça seu dinheiro de volta. Sem perguntas.</strong
+              >
+            </p>
+
+            <div class="guarantee-tagline">
+              <span>O risco é meu.</span>
+              <span>A transformação é sua.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== RECAP SECTION ==================== -->
+    <section class="recap-section">
+      <div class="container">
+        <div class="recap-content">
+          <div class="decorative-dots">✦✦✦</div>
+
+          <h2 class="section-title">
+            O Que Você <span class="text-gradient">Terá Acesso:</span>
+          </h2>
+
+          <div class="benefits-grid">
+            <div class="benefit-item">
+              <div class="benefit-check">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <span>Saia do anonimato e seja vista como profissional</span>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-check">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <span>Atraia clientes todos os dias (não só no fim do mês)</span>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-check">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <span>Poste com estratégia, não com insegurança</span>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-check">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <span>Torne-se referência na sua região</span>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-check">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <span>Construa fluxo constante de novas clientes</span>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-check">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <span>Aprenda a vender sem parecer insistente</span>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-check">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <span>Tenha uma agenda organizada e previsível</span>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-check">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <span>Cresça com segurança, autoridade e confiança</span>
+            </div>
+          </div>
+
+          <div class="pricing-card" id="ancora">
+            <div class="pricing-divider"></div>
+
+            <div style="margin-bottom: 24px">
+              <p class="pricing-value">R$ 37<span>,90</span></p>
+              <p class="pricing-label">à vista</p>
+              <p class="pricing-installment">OU 10X DE R$3,70</p>
+            </div>
+
+            <div class="pricing-cta">
+              <a
+                href="https://pay.kiwify.com.br/FYfEmqq"
+                class="btn-primary"
+                style="width: 100%; max-width: 400px"
+                target="_blank"
+              >
+                Entrar para a Jornada Agora
+              </a>
+            </div>
+
+            <div class="pricing-badges">
+              <div class="pricing-badge">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+                <span>Compra Segura</span>
+              </div>
+              <div class="pricing-badge">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+                <span>Satisfação Garantida</span>
+              </div>
+              <div class="pricing-badge">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="1" y="4" width="22" height="16" rx="2" ry="2" />
+                  <line x1="1" y1="10" x2="23" y2="10" />
+                </svg>
+                <span>Privacidade Protegida</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FINAL CTA SECTION ==================== -->
+    <section class="final-cta-section gradient-hero">
+      <div class="container">
+        <div class="final-cta-content">
+          <div class="decorative-dots" style="color: var(--accent)">✦✦✦</div>
+
+          <h2 class="section-title">
+            Pronta para Lotar Sua <span class="text-gradient">Agenda</span>?
+          </h2>
+
+          <p
+            style="
+              font-size: 1.125rem;
+              color: var(--muted-foreground);
+              margin-bottom: 32px;
+            "
+          >
+            Em 7 dias, você pode estar atraindo clientes de um jeito que nunca
+            imaginou.
+          </p>
+
+          <a
+            href="https://pay.kiwify.com.br/FYfEmqq"
+            class="btn-primary"
+            target="_blank"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            Começar Agora por R$ 37,90
+          </a>
+
+          <div class="final-cta-badges">
+            <div class="final-cta-badge">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+              <span>Garantia de 7 dias</span>
+            </div>
+            <span class="dot"></span>
+            <div class="final-cta-badge">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+              <span>Acesso imediato</span>
+            </div>
+            <span class="dot"></span>
+            <span>Pagamento seguro</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FOOTER SECTION ==================== -->
+    <footer class="footer-section">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <span>© 2026 Jornada Lota Agenda</span>
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"
+              />
+            </svg>
+            <span>Alanna Barbosa</span>
+          </div>
+
+          <div class="footer-links">
+            <a href="#">Termos de Uso</a>
+            <a href="#">Política de Privacidade</a>
+            <a href="#">Contato</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
+
